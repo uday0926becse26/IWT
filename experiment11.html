@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Demo</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        h2 {
+            color: #2563eb;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        #main-title {
+            text-align: center;
+            font-size: 2.5rem;
+        }
+
+        p {
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Inline CSS -->
+    <header style="background-color: #1e293b; color: white;
+                   padding: 30px; text-align: center;">
+        <h1 id="main-title" style="color: #facc15;">
+            Welcome to CSS Styling
+        </h1>
+        <p>Learn colors, selectors, units and typography.</p>
+    </header>
+
+    <nav>
+        <a href="#selectors">Selectors</a>
+        <a href="#colors">Colors</a>
+        <a href="#typography">Typography</a>
+    </nav>
+
+    <main class="container">
+        <section class="card" id="selectors">
+            <h2>CSS Selectors</h2>
+            <p>
+                CSS selectors target HTML elements. This paragraph
+                uses an element selector, while this card uses a class
+                selector and the title uses an ID selector.
+            </p>
+            <p class="highlight">
+                This text demonstrates a class selector.
+            </p>
+        </section>
+
+        <section class="card" id="colors">
+            <h2>Colors and Units</h2>
+            <p>CSS supports named colors, HEX codes, RGB and HSL.</p>
+            <div class="color-box">HEX: #2563eb</div>
+            <p>Padding: 1rem | Width: 100% | Font size: 1.2em</p>
+        </section>
+
+        <section class="card" id="typography">
+            <h2>Typography and Text Styling</h2>
+            <p class="bold-text">This text is bold.</p>
+            <p class="italic-text">This text is italic.</p>
+            <p class="underlined-text">This text is underlined.</p>
+            <p class="uppercase-text">this text is uppercase.</p>
+            <p class="shadow-text">This text has a shadow effect.</p>
+        </section>
+
+        <section class="card">
+            <h2>CSS Priority</h2>
+            <p style="color: #dc2626;">
+                This paragraph demonstrates inline CSS.
+            </p>
+            <p class="highlight">
+                This paragraph demonstrates external CSS.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CSS Styling Demo | Learn by Practice</p>
+    </footer>
+
+</body>
+</html>
+
+

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admission Form</title>
+</head>
+<style>
+
+.focus-box {
+  display: block;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 2px solid green;
+  border-radius: 4px;
+}
+
+.focus-box:focus{
+  border-color: blue;
+  background-color: aliceblue;
+}
+
+</style>
+<body bgcolor="lightblue">
+
+
+    <H1 style="text-align: center;"><u>COLLEGE ADMISSION FORM</u></H1>
+<form action="#" method="post">
+  <label for="fname">First Name:</label>
+  <input type="text" id="fname" name="fname"required><br><br>
+
+  <label for="lname">Last Name:</label>
+  <input type="text" id="lname" name="lname" required><br><br>
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email"placeholder = "Enter your email"class="focus-box" required><br><br>
+
+  <label for="gender">Gender:</label>
+  <input type="radio" id="male" name="gender" value="male" required>
+  <label for="male">Male</label>
+  <input type="radio" id="female" name="gender" value="female" required>
+  <label for="female">Female</label><br><br>        
+
+    <label for="course">Course:</label> 
+    <select id="course" name="course" required>
+        <option value="">Select a course</option>
+        <option value="btech">B.Tech</option>
+        <option value="mtech">M.Tech</option>
+        <option value="mba">MBA</option>
+        <option value="msc">M.Sc</option>   
+    </select><br><br>   
+    <label for="Class10pecentrage" >Class 10 Percentage:</label>
+    <input type="number" id="Class10pecentrage" name="Class10pecentrage" min="60" max="100" required><br><br>
+    <label for="Class12pecentrage" >Class 12 Percentage:</label>
+    <input type="number" id="Class12pecentrage" name="Class12pecentrage" min="60" max="100" required><br><br>
+    <input type="checkbox" id="agree" name="agree" required>
+    <label for="agree">I agree to the terms and conditions</label><br><br>
+    
+    <label for="Address">Address:</label>
+    <textarea id="Address" name="Address"placeholder ="Write text here" rows="4" cols="50" required></textarea><br><br>
+    <label for="City">City:</label>
+    <input type="text" id="City" name="City" required><br><br>
+    <label for="State">State:</label>
+    <input type="text" id="State" name="State" required><br><br>
+    <label for="Country">Country:</label>
+    <input type="text" id="Country" name="Country" required><br><br>
+    <label for="Pincode">Pincode:</label>
+    <input type="number" id="Pincode" name="Pincode" min="100000" max="999999" required><br><br>
+    <label for="Phone           
+
+Number">Phone Number:</label>
+    <input type="tel" id="PhoneNumber" name="PhoneNumber" pattern="[0-9]{10}" required><br><br>
+    <label for="DOB">Date of Birth:</label>
+    <input type="date" id="DOB" name="DOB" required><br><br>
+    <label for="Nationality">Nationality:</label>
+    <input type="text" id="Nationality" name="Nationality" required><br><br>
+
+  <input type="submit" value="Submit">
+  <input type="reset" value="Reset">
+</form>
+</body>
+</html>
