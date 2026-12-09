@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible College Student Portal</title>
+</head>
+<body>
+
+    <header id="home">
+        <h1>College Student Portal</h1>
+        <p>Education, Learning and Student Success</p>
+        <hr>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <h2>Main Menu</h2>
+        <a href="#home">Home</a> |
+        <a href="#about">About Us</a> |
+        <a href="#services">Services</a> |
+        <a href="#login">Student Login</a> |
+        <a href="#feedback">Feedback</a> |
+        <a href="#contact">Contact</a>
+        <hr>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>Welcome to Our College</h2>
+
+            <img
+                src="https://images.unsplash.com/photo-1562774053-701939374585?w=800"
+                alt="College campus building surrounded by trees"
+                width="500">
+
+            <p>Welcome to our College Student Portal.
+            This website provides students with useful academic
+            information, college notices, library services,
+            and contact details.</p>
+
+            <p>Our goal is to make college information easy
+            to access for every student.</p>
+
+            <a href="#services">Explore Student Services</a>
+        </section>
+
+        <hr>
+
+        <section id="services">
+            <h2>Student Services</h2>
+
+            <article>
+                <h3>Academic Information</h3>
+                <p>Students can learn about courses, assignments,
+                examinations, and academic activities.</p>
+            </article>
+
+            <article>
+                <h3>College Notices</h3>
+                <ul>
+                    <li>Check examination announcements.</li>
+                    <li>Read admission notices.</li>
+                    <li>Get information about college events.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Library Services</h3>
+                <p>Students can use library books and educational
+                materials to improve their knowledge.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="login">
+            <h2>Student Login Form</h2>
+            <p>Enter your details in the fields below.</p>
+
+            <form onsubmit="event.preventDefault();
+                document.getElementById('loginMessage').textContent =
+                'Demo login submitted. No authentication was performed.';">
+
+                <fieldset>
+                    <legend>Student Details</legend>
+
+                    <label for="studentName">Full Name:</label><br>
+                    <input type="text" id="studentName"
+                        name="studentName" autocomplete="name"
+                        required>
+                    <br><br>
+
+                    <label for="studentEmail">Email Address:</label><br>
+                    <input type="email" id="studentEmail"
+                        name="studentEmail" autocomplete="email"
+                        required>
+                    <br><br>
+
+                    <label for="studentPassword">Password:</label><br>
+                    <input type="password" id="studentPassword"
+                        name="studentPassword"
+                        autocomplete="current-password"
+                        required>
+                    <br><br>
+
+                    <button type="submit">Login</button>
+                    <button type="reset">Clear Form</button>
+                </fieldset>
+            </form>
+
+            <p id="loginMessage" role="status"
+                aria-live="polite"></p>
+        </section>
+
+        <hr>
+
+        <section id="feedback">
+            <h2>Student Feedback Form</h2>
+            <p>Please share your ideas and suggestions with us.</p>
+
+            <form onsubmit="event.preventDefault();
+                document.getElementById('feedbackMessage').textContent =
+                'Thank you! Your demo feedback was submitted.';">
+
+                <fieldset>
+                    <legend>Feedback Details</legend>
+
+                    <label for="feedbackName">Your Name:</label><br>
+                    <input type="text" id="feedbackName"
+                        name="feedbackName" autocomplete="name"
+                        required>
+                    <br><br>
+
+                    <label for="feedbackType">Feedback Category:</label><br>
+                    <select id="feedbackType" name="feedbackType"
+                        required>
+                        <option value="">Choose a category</option>
+                        <option value="Suggestion">Suggestion</option>
+                        <option value="Complaint">Complaint</option>
+                        <option value="Appreciation">Appreciation</option>
+                    </select>
+                    <br><br>
+
+                    <label for="feedbackText">Your Message:</label><br>
+                    <textarea id="feedbackText" name="feedbackText"
+                        rows="5" cols="40" required></textarea>
+                    <br><br>
+
+                    <button type="submit">Submit Feedback</button>
+                    <button type="reset">Clear Form</button>
+                </fieldset>
+            </form>
+
+            <p id="feedbackMessage" role="status"
+                aria-live="polite"></p>
+        </section>
+
+        <hr>
+
+        <aside>
+            <h2>Useful Links</h2>
+            <ul>
+                <li><a href="#services">Student Services</a></li>
+                <li><a href="#login">Student Login</a></li>
+                <li><a href="#feedback">Feedback Form</a></li>
+                <li><a href="https://www.google.com">Google Search</a></li>
+            </ul>
+        </aside>
+
+        <hr>
+
+        <section id="contact">
+            <h2>Contact Information</h2>
+            <address>
+                College Administration Office<br>
+                Email:
+                <a href="mailto:college@example.com">
+                    college@example.com
+                </a><br>
+                Office Hours: Monday to Friday, 9 AM to 4 PM
+            </address>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 College Student Portal.</p>
+        <p>All Rights Reserved.</p>
+        <a href="#home">Back to Top</a>
+    </footer>
+
+</body>
+</html>

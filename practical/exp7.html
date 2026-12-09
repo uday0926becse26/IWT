@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+
+    <form>
+        Full Name:
+        <input type="text" name="name"
+        required minlength="3" maxlength="30"
+        pattern="[A-Za-z ]+">
+        <br><br>
+
+        Email:
+        <input type="email" name="email" required>
+        <br><br>
+
+        Password:
+        <input type="password" name="password"
+        required minlength="8" maxlength="15">
+        <br><br>
+
+        Phone Number:
+        <input type="tel" name="phone"
+        pattern="[0-9]{10}" required>
+        <br><br>
+
+        Age:
+        <input type="number" name="age"
+        min="16" max="30" required>
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender"
+        value="Male" required> Male
+        <input type="radio" name="gender"
+        value="Female"> Female
+        <br><br>
+
+        Hobbies:
+        <input type="checkbox" name="hobby"
+        value="Sports"> Sports
+        <input type="checkbox" name="hobby"
+        value="Music"> Music
+        <br><br>
+
+        Course:
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option>BCA</option>
+            <option>B.Tech</option>
+            <option>BBA</option>
+            <option>B.Sc</option>
+        </select>
+        <br><br>
+
+        City:
+        <input type="text" name="city"
+        required minlength="2" maxlength="25">
+        <br><br>
+
+        Address:
+        <textarea name="address"
+        rows="3" cols="25" maxlength="100"
+        required></textarea>
+        <br><br>
+        Date of Birth:
+        <input type="date" name="dob" required>
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+    </form>
+
+</body>
+</html>

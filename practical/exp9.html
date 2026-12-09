@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+</head>
+<body>
+
+    <header id="home">
+        <h1>COLLEGE STUDENT PORTAL</h1>
+        <p>Learn, Grow and Achieve Your Goals</p>
+        <hr>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About</a> |
+        <a href="#services">Services</a> |
+        <a href="#login">Student Login</a> |
+        <a href="#feedback">Feedback</a> |
+        <a href="#contact">Contact</a>
+        <hr>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>Welcome to Our College</h2>
+
+            <img
+                src="https://images.unsplash.com/photo-1562774053-701939374585?w=900"
+                alt="College campus building"
+                width="500">
+
+            <p>Welcome to the College Student Portal.
+            This portal helps students access academic information,
+            course details, notices, and college services in one place.</p>
+
+            <button type="button"
+                onclick="alert('Welcome to the College Student Portal!')">
+                Get Started
+            </button>
+        </section>
+
+        <hr>
+
+        <section id="services">
+            <h2>Student Services</h2>
+
+            <article>
+                <h3>Academic Information</h3>
+                <p>Check course details, subjects, assignments,
+                examination schedules, and results.</p>
+                <button type="button"
+                    onclick="alert('Academic information selected.')">
+                    View Academics
+                </button>
+            </article>
+
+            <article>
+                <h3>College Notices</h3>
+                <ul>
+                    <li>Admissions are open for the new session.</li>
+                    <li>Students should check examination dates.</li>
+                    <li>Annual sports activities will be announced soon.</li>
+                </ul>
+                <button type="button"
+                    onclick="alert('Please check the college notice board.')">
+                    View Notices
+                </button>
+            </article>
+
+            <article>
+                <h3>Library Services</h3>
+                <p>Students can access books, study materials,
+                and educational resources.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="login">
+            <h2>Student Login</h2>
+            <p>Enter your details to access the student portal.</p>
+
+            <form onsubmit="event.preventDefault();
+                document.getElementById('loginMessage').textContent =
+                'Demo only: connect a secure login system to sign in.';">
+
+                <label for="studentName">Student Name:</label><br>
+                <input type="text" id="studentName"
+                    name="studentName" required
+                    placeholder="Enter your name"><br><br>
+
+                <label for="studentEmail">Email Address:</label><br>
+                <input type="email" id="studentEmail"
+                    name="studentEmail" required
+                    placeholder="Enter your email"><br><br>
+
+                <label for="studentPassword">Password:</label><br>
+                <input type="password" id="studentPassword"
+                    name="studentPassword" required
+                    placeholder="Enter password"><br><br>
+
+                <button type="submit">Login</button>
+                <button type="reset">Clear</button>
+            </form>
+
+            <p id="loginMessage" role="status"></p>
+        </section>
+
+        <hr>
+
+        <section id="feedback">
+            <h2>Student Feedback Form</h2>
+            <p>Share your suggestions to help us improve.</p>
+
+            <form onsubmit="event.preventDefault();
+                document.getElementById('feedbackMessage').textContent =
+                'Thank you! Your demo feedback has been entered.';">
+
+                <label for="feedbackName">Your Name:</label><br>
+                <input type="text" id="feedbackName"
+                    name="feedbackName" required
+                    placeholder="Enter your name"><br><br>
+
+                <label for="feedbackType">Feedback Type:</label><br>
+                <select id="feedbackType" name="feedbackType" required>
+                    <option value="">Select feedback type</option>
+                    <option value="Suggestion">Suggestion</option>
+                    <option value="Complaint">Complaint</option>
+                    <option value="Appreciation">Appreciation</option>
+                </select><br><br>
+
+                <label for="comments">Your Message:</label><br>
+                <textarea id="comments" name="comments"
+                    rows="5" cols="40" required
+                    placeholder="Write your feedback here"></textarea>
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+            </form>
+
+            <p id="feedbackMessage" role="status"></p>
+        </section>
+
+        <hr>
+
+        <aside>
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="#services">Student Services</a></li>
+                <li><a href="#login">Student Login</a></li>
+                <li><a href="#feedback">Submit Feedback</a></li>
+                <li><a href="https://www.google.com">Search Online</a></li>
+            </ul>
+        </aside>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p><b>Department:</b> College Administration</p>
+            <p><b>Email:</b> college@example.com</p>
+            <p><b>Office Hours:</b> Monday to Friday, 9 AM to 4 PM</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 College Student Portal</p>
+        <p>All Rights Reserved.</p>
+        <a href="#home">Back to Top</a>
+    </footer>
+
+</body>
+</html>
+
