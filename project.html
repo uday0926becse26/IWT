@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paradise Resort</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8f8f2;
+    color: #26382d;
+}
+
+/* Navbar */
+header {
+    background: #173c2b;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+.logo span {
+    color: #d9b66d;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #d9b66d;
+}
+
+/* Hero */
+.hero {
+    height: 420px;
+    background: linear-gradient(#0006,#0006),
+    url("https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200")
+    center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #d9b66d;
+    color: #173c2b;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* Common Sections */
+section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #173c2b;
+}
+
+.subtitle {
+    color: #888;
+    margin-bottom: 30px;
+}
+
+/* About */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    text-align: left;
+}
+
+.about img {
+    width: 48%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about p {
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Rooms */
+.rooms {
+    background: #edf2eb;
+}
+
+.room-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.room {
+    width: 280px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #0002;
+    transition: 0.3s;
+}
+
+.room:hover {
+    transform: translateY(-6px);
+}
+
+.room img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.room h3 {
+    margin: 12px;
+}
+
+.room p {
+    color: #b18a40;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.room a {
+    display: inline-block;
+    background: #173c2b;
+    color: white;
+    padding: 10px 20px;
+    margin-bottom: 15px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Facilities */
+.facility-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.facility {
+    background: white;
+    padding: 25px;
+    width: 190px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #0001;
+}
+
+.facility h3 {
+    color: #b18a40;
+    margin-bottom: 10px;
+}
+
+/* Offer */
+.offer {
+    background: #173c2b;
+    color: white;
+    padding: 50px 15px;
+    text-align: center;
+}
+
+.offer h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.offer p {
+    margin-bottom: 25px;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 30%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Contact */
+.contact {
+    background: #edf2eb;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+/* Footer */
+footer {
+    background: #102c20;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .gallery img {
+        width: 45%;
+    }
+}
+
+@media(max-width: 480px) {
+    .room {
+        width: 100%;
+    }
+
+    .gallery img {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+<nav>
+    <h2 class="logo">PARADISE <span>RESORT</span></h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- Home -->
+<div class="hero" id="home">
+    <div>
+        <h1>Welcome To Paradise Resort</h1>
+        <p>Experience Luxury, Nature and Comfort</p>
+        <a href="#rooms" class="btn">Explore Rooms</a>
+    </div>
+</div>
+
+<!-- About -->
+<section class="about" id="about">
+    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600" alt="Resort">
+    <div>
+        <h2>About Our Resort</h2>
+        <p>Paradise Resort is a beautiful destination for
+        relaxation and luxury. Enjoy peaceful surroundings,
+        comfortable rooms, delicious food and excellent
+        hospitality with your family and friends.</p>
+        <a href="#contact" class="btn">Know More</a>
+    </div>
+</section>
+
+<!-- Rooms -->
+<section class="rooms" id="rooms">
+    <h2>Our Luxury Rooms</h2>
+    <p class="subtitle">Choose your perfect stay</p>
+
+    <div class="room-container">
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=400" alt="Deluxe Room">
+            <h3>Deluxe Room</h3>
+            <p>₹3,500 / Night</p>
+            <a href="#contact">Book Now</a>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=400" alt="Premium Room">
+            <h3>Premium Suite</h3>
+            <p>₹5,500 / Night</p>
+            <a href="#contact">Book Now</a>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400" alt="Luxury Villa">
+            <h3>Luxury Villa</h3>
+            <p>₹8,000 / Night</p>
+            <a href="#contact">Book Now</a>
+        </div>
+    </div>
+</section>
+
+<!-- Facilities -->
+<section id="facilities">
+    <h2>Our Facilities</h2>
+    <p class="subtitle">Enjoy our premium services</p>
+
+    <div class="facility-box">
+        <div class="facility">
+            <h3>🏊 Swimming Pool</h3>
+            <p>Relax and enjoy</p>
+        </div>
+
+        <div class="facility">
+            <h3>🍽 Restaurant</h3>
+            <p>Delicious food</p>
+        </div>
+
+        <div class="facility">
+            <h3>💆 Spa</h3>
+            <p>Relaxing treatments</p>
+        </div>
+
+        <div class="facility">
+            <h3>🏋 Gym</h3>
+            <p>Fitness facilities</p>
+        </div>
+    </div>
+</section>
+
+<!-- Offer -->
+<div class="offer">
+    <h2>Special Holiday Offer!</h2>
+    <p>Enjoy your vacation with our exclusive packages.</p>
+    <a href="#contact" class="btn">Book Your Stay</a>
+</div>
+
+<!-- Gallery -->
+<section>
+    <h2>Our Gallery</h2>
+    <p class="subtitle">Explore beautiful resort views</p>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=400" alt="Resort">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400" alt="Hotel">
+        <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=400" alt="Pool">
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Paradise Resort, India</p>
+    <p>📞 +91 98765 43210</p>
+    <p>✉ paradise@example.com</p>
+    <a href="mailto:paradise@example.com" class="btn">Send Email</a>
+</section>
+
+<!-- Footer -->
+<footer>
+    <h2 style="color:white;">PARADISE RESORT</h2>
+    <p>Relax, Refresh and Reconnect with Nature.</p>
+    <p>© 2026 Paradise Resort. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

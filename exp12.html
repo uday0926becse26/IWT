@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile Webpage</title>
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            color: #333333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        h3 {
+            color: darkblue;
+            border-bottom: 2px solid lightblue;
+            padding-bottom: 5px;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            width: 500px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 12px gray;
+        }
+
+        .highlight {
+            color: green;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .details {
+            background-color: #f4f8fb;
+            padding: 12px;
+            border-radius: 6px;
+            margin: 8px 0;
+        }
+
+        /* ID Selector */
+        #student-name {
+            color: darkred;
+            text-align: center;
+            font-size: 28px;
+        }
+
+        #roll-number {
+            color: blue;
+            font-weight: bold;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid blue;
+            border-radius: 5px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid gray;
+            border-radius: 5px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .profile h3 {
+            margin-top: 20px;
+        }
+
+        /* Specificity Demonstration */
+        p {
+            color: black;
+        }
+
+        .highlight {
+            color: green;
+        }
+
+        #special {
+            color: purple;
+            font-weight: bold;
+        }
+
+        /* Button Styling */
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: blue;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div class="profile">
+
+        <h2 id="student-name">Uday Bansal</h2>
+
+        <p class="highlight">
+            Welcome to My Student Profile!
+        </p>
+
+        <p id="special">
+            I am a Computer Science student.
+        </p>
+
+        <h3>Personal Information</h3>
+
+        <div class="details">
+            <p><b>Student Name:</b> Uday Bansal </p>
+
+            <p id="roll-number">
+                <b>Roll Number:</b> 2610990926
+            </p>
+
+            <p><b>Father's Name:</b> Mr. Hitesh Bansal</p>
+
+            <p><b>Mother's Name:</b> Mrs. Pooja Rani</p>
+
+            <p><b>Date of Birth:</b> 1 October 2009</p>
+
+            <p><b>Gender:</b> Male</p>
+
+            <p><b>Nationality:</b> Indian</p>
+        </div>
+
+        <h3>Academic Information</h3>
+
+        <div class="details">
+            <p><b>College:</b> CHITKARA UNIVERSITY</p>
+
+            <p><b>Course:</b> B.Tech Computer Science</p>
+
+            <p><b>Year:</b> 1st Year</p>
+
+            <p><b>Semester:</b> 1st Semester</p>
+
+            <p><b>Department:</b> Computer Science</p>
+
+            <p><b>Skills:</b> HTML, CSS, JavaScript</p>
+        </div>
+
+        <h3>Contact Information</h3>
+
+        <div class="details">
+
+            <p><b>Email Address:</b></p>
+            <input type="email"
+                   value="udaybansal@gmail.com">
+
+            <p><b>Phone Number:</b></p>
+            <input type="text"
+                   value="9898734645">
+
+            <p><b>Address:</b> Mohali, Punjab, India</p>
+
+        </div>
+
+        <h3>About Me</h3>
+
+        <p>
+            My name is Uday Bansal . I am a student
+            of B.Tech Computer Science. I am interested
+            in web development, programming, and
+            learning new technologies. My goal is to
+            become a successful software developer.
+        </p>
+
+        <h3>My Hobbies</h3>
+
+        <ul>
+            <li>Reading Books</li>
+            <li>Playing Cricket</li>
+            <li>Listening to Music</li>
+            <li>Learning Programming</li>
+            <li>Internet Surfing</li>
+        </ul>
+
+        <center>
+            <button>Submit Profile</button>
+        </center>
+
+    </div>
+
+</body>
+</html>
